@@ -1,6 +1,6 @@
-import {richCodec} from "./rich.mjs?v=0.1.4";
+import {richCodec} from "./rich.mjs?v=0.1.15";
 import {createP03,fixture as seedP03} from "./models/domain-v012.mjs";
-import {createMedical,seedMedical} from "./models/medical.mjs?v=0.1.13";
+import {createMedical,seedMedical} from "./models/medical.mjs?v=0.1.15";
 import {createNotes} from "./models/notes.mjs";
 import {createNotifications,calendarIcs} from "./models/notifications.mjs";
 function createAppData({createP03,seedP03,createMedical,seedMedical,createNotes,createNotifications,calendarIcs,uuid,now=()=>new Date().toISOString()}){
