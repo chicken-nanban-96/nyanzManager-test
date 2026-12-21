@@ -1,5 +1,5 @@
 import {richCodec} from "./rich.mjs?v=0.1.16";
-import {createP03,fixture as seedP03} from "./models/domain-v012.mjs";
+import {createP03,fixture as seedP03} from "./models/domain-v012.mjs?v=0.1.18";
 import {createMedical,seedMedical} from "./models/medical.mjs?v=0.1.15";
 import {createNotes} from "./models/notes.mjs";
 import {createNotifications,calendarIcs} from "./models/notifications.mjs";
