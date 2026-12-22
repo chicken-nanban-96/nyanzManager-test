@@ -1,135 +1,135 @@
 {
   "schema": 1,
   "mode": "CONFIGURED_SYNTHETIC_ONLY",
-  "release": "edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294",
+  "release": "8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182",
   "files": [
     {
       "path": "connected/index.html",
-      "sha256": "d48b5d18daf34d2cbc3c68911fbc81ce7f6f9c65dc633384ee84a322e3eb9262",
+      "sha256": "83c9d7804e137fcebdc73e6f0a2fa6c8e71d4f61baae90d1ec8ca019d93ea899",
       "bytes": 1424
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/app-context.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/app-context.mjs",
       "sha256": "0500f51e91137eb2f34d0ec8224c770fcb410bf38f22b31abaf8560859c4a2ff",
       "bytes": 382
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/app.css",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/app.css",
       "sha256": "3d773aa9e379e9d0b80b990df0652f638e475ed4cc6121f9207c455580f7f567",
       "bytes": 12207
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/app.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/app.mjs",
       "sha256": "949635a75fcba69988a67ee3758bd0b52610307ea237827565031e371c7b9bc7",
       "bytes": 130925
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/command-client.mjs",
-      "sha256": "da5e1c35e6fb81a0010ce163eb2572229aaccc7f792d25ff0d7d8764d9b341da",
-      "bytes": 1568
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/command-client.mjs",
+      "sha256": "943f0af09b0ecc0812dafefdc13b41befdfe14470892b630788d6fdbbaed581a",
+      "bytes": 1794
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/connected-data.mjs",
-      "sha256": "d972a75e84c23cd8eef0b5dd24957c5b3ff079730d9b1401fb36ec4cae601cf2",
-      "bytes": 12943
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/connected-data.mjs",
+      "sha256": "9449a7cb56fe9264dda6e47a9096fd9a5ce54343a0b1fff401c098b6cacb5126",
+      "bytes": 13534
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/connected-google-config.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/connected-google-config.mjs",
       "sha256": "5175c05a618d2818453ad0012c4d339a89944eef9bbe94ad962afc3d65d21ffa",
       "bytes": 437
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/connected-google.mjs",
-      "sha256": "d3e7b1ad279ea24ade26cdf1fbe06cb83dc2d8f1828a17375548971223123d95",
-      "bytes": 3191
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/connected-google.mjs",
+      "sha256": "7ae05006debdf322101b641f1f7b36d4504cb82d3a73732d94fc9d5d2ac1cc76",
+      "bytes": 3216
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/connected-import.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/connected-import.mjs",
       "sha256": "be87ffe894d2f335d5d66296b712180bb397d9fa0bc1c8737eff7aa83ee352b9",
       "bytes": 5216
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/connected-media.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/connected-media.mjs",
       "sha256": "2faf2894d18a104269b7d3726420f0223b2184aa538cb9441f4f39e6a3bb6914",
       "bytes": 3773
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/connected-start.mjs",
-      "sha256": "45fcda64047de87bc895fb452a78c222694f369466bf6ec7171ee85816dbdbc5",
-      "bytes": 506
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/connected-start.mjs",
+      "sha256": "ec0b044873b6b247a3f07cf1250a3bc35298291fd2e1a5558e00ef42046baf4f",
+      "bytes": 534
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/data.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/data.mjs",
       "sha256": "d7d793bf7654f94df12c56af2499c04df0459f12f93a03f63ed2c5ab25e9e2ba",
       "bytes": 24536
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/google-connected-auth.mjs",
-      "sha256": "45cc68885845fc268b1a8feabbacf364a6774fe2334ae9e40c64deb68ea4b068",
-      "bytes": 4864
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/google-connected-auth.mjs",
+      "sha256": "9b4ca6eaa026a1d24c8d54f5c2c5e7defa0a93639aeb518a287acf4c4953d5fb",
+      "bytes": 5020
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/maintenance.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/maintenance.mjs",
       "sha256": "bb78e27ca6da2c32fa31efbe5879299bdcb28fb3cc39dbbf65af50af8dab6d13",
       "bytes": 6418
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/media.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/media.mjs",
       "sha256": "567e4eb7c603a17163a1ba06d15d0a99d05130ad1febc3b3b70596df6b6ca0fd",
       "bytes": 2770
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/rich.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/rich.mjs",
       "sha256": "cc49b8edc977321ef9bd723e959d9533f107232269ead398c7b39f195feeeceb",
       "bytes": 2739
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/app/zip.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/app/zip.mjs",
       "sha256": "18fcfca3d6113058c33c87c762f7b30954a60785fc68f5692274d881a972956c",
       "bytes": 3264
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p03/domain-v012.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p03/domain-v012.mjs",
       "sha256": "21ad1829e30e9dab3c31c229b979f495ed2046f5f13de15bf8d16f388e21aa21",
       "bytes": 15301
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p04/medical.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p04/medical.mjs",
       "sha256": "aaaf669778c769d98ef8dfc31d66e1d58cb8a9e79f822e958f98408c7fdc56f9",
       "bytes": 24267
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p05/notes.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p05/notes.mjs",
       "sha256": "06ff7a6ae31f553104746733d07dcad57d1a54fa72efd8280786f7698a3de096",
       "bytes": 20689
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p06/editor.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p06/editor.mjs",
       "sha256": "4ef66db90e2bc893a1fc0bc5162a80ab51f2a1d6f1ddb0a046f1ae62c1ca3ef9",
       "bytes": 7620
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p07/retention.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p07/retention.mjs",
       "sha256": "4d5fd32306e45cbf93eb42de5f01e317ed6e05da23c8faa942ab2bba9ab69f0c",
       "bytes": 12737
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p08/notifications.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p08/notifications.mjs",
       "sha256": "ba27c1def5246c36b69bf1d8a705fce9422197e43014e25540057669958c332f",
       "bytes": 8530
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p09/import-archive.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p09/import-archive.mjs",
       "sha256": "b138398b887c1ce472c088ff927ed628420a06d5f93fc13b2b9e988acce92d3c",
       "bytes": 4114
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p09/import-model.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p09/import-model.mjs",
       "sha256": "28ed811aadea6a1732429bf149bda6d3da5b2cef72f007f74edfc74da82ebdd7",
       "bytes": 6371
     },
     {
-      "path": "connected/releases/edd13903305524315e2069cce790cec914a7626b5cab6b84f700472b7fcae294/p09/import.mjs",
+      "path": "connected/releases/8ad3a9ac93f500892240aa6df51fc0774b0db27a189bb6895f55bed2380e6182/p09/import.mjs",
       "sha256": "e035efffeff77626c4499060baf206c62612e7188c284f789948ef9e9d817ab3",
       "bytes": 8662
     }
