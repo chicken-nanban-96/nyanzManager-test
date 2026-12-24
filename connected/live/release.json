@@ -56,8 +56,8 @@
     },
     {
       "path": "connected/live/index.html",
-      "gitBlob": "9f269cf31e5209c520de7b4ea9d243d51e2b7b2a",
-      "bytes": 2127
+      "gitBlob": "9d80a6c056f1ce1f574465ce20931a438b92b2a3",
+      "bytes": 2220
     },
     {
       "path": "connected/live/manifest.webmanifest",
@@ -196,23 +196,23 @@
     },
     {
       "path": "connected/live/start-v3.html",
-      "gitBlob": "9f269cf31e5209c520de7b4ea9d243d51e2b7b2a",
-      "bytes": 2127
+      "gitBlob": "9d80a6c056f1ce1f574465ce20931a438b92b2a3",
+      "bytes": 2220
     },
     {
       "path": "connected/live/start-v4.html",
-      "gitBlob": "9f269cf31e5209c520de7b4ea9d243d51e2b7b2a",
-      "bytes": 2127
+      "gitBlob": "9d80a6c056f1ce1f574465ce20931a438b92b2a3",
+      "bytes": 2220
     },
     {
       "path": "connected/live/start-v5.html",
-      "gitBlob": "9f269cf31e5209c520de7b4ea9d243d51e2b7b2a",
-      "bytes": 2127
+      "gitBlob": "9d80a6c056f1ce1f574465ce20931a438b92b2a3",
+      "bytes": 2220
     },
     {
       "path": "connected/live/start-v6.html",
-      "gitBlob": "9f269cf31e5209c520de7b4ea9d243d51e2b7b2a",
-      "bytes": 2127
+      "gitBlob": "9d80a6c056f1ce1f574465ce20931a438b92b2a3",
+      "bytes": 2220
     },
     {
       "path": "connected/live/sw.js",
@@ -230,5 +230,7 @@
       "bytes": 30240
     }
   ],
-  "note": "Reduce foreground contention: do not automatically fetch native originals or write thumbnails during browsing. Existing previews and originals preserved; no GAS or data changes."
+  "note": "Reduce foreground contention: do not automatically fetch native originals or write thumbnails during browsing. Existing previews and originals preserved; no GAS or data changes. Login panel includes visible UI version and JST build time; module bundle unchanged.",
+  "uiVersion": "負荷軽減28",
+  "updatedAt": "2026-12-25T03:56:34+09:00"
 }
