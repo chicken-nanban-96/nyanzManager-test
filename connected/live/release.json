@@ -1,9 +1,39 @@
 {
   "schema": 1,
   "mode": "LIVE_PRIVATE",
-  "sourceCommit": "ab4484b1c82690930666b9ddf16e252378d2515b",
+  "sourceCommit": "24a1f2018dcea68d6a8097b8d9323d44bfaa107d",
   "release": "live-ab4484b-24",
   "files": [
+    {
+      "path": "apple-touch-icon-precomposed.png",
+      "gitBlob": "40f4d13803bc2137fe318100dd6e98536410f642",
+      "bytes": 30240
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "gitBlob": "40f4d13803bc2137fe318100dd6e98536410f642",
+      "bytes": 30240
+    },
+    {
+      "path": "connected/live/apple-touch-icon-precomposed.png",
+      "gitBlob": "40f4d13803bc2137fe318100dd6e98536410f642",
+      "bytes": 30240
+    },
+    {
+      "path": "connected/live/apple-touch-icon.png",
+      "gitBlob": "40f4d13803bc2137fe318100dd6e98536410f642",
+      "bytes": 30240
+    },
+    {
+      "path": "connected/live/favicon.ico",
+      "gitBlob": "201ae12337ca83d483d12907e2709a9889a51ef4",
+      "bytes": 30262
+    },
+    {
+      "path": "connected/live/favicon.png",
+      "gitBlob": "40f4d13803bc2137fe318100dd6e98536410f642",
+      "bytes": 30240
+    },
     {
       "path": "connected/live/icon-192.png",
       "gitBlob": "40f4d13803bc2137fe318100dd6e98536410f642",
@@ -26,8 +56,8 @@
     },
     {
       "path": "connected/live/index.html",
-      "gitBlob": "2e1b19e16ce3950a17837cc50e8056dbb197c4c3",
-      "bytes": 1812
+      "gitBlob": "dc76d488a1fbce564ca161ec9b42e48a4932aeaf",
+      "bytes": 2133
     },
     {
       "path": "connected/live/manifest.webmanifest",
@@ -166,29 +196,39 @@
     },
     {
       "path": "connected/live/start-v3.html",
-      "gitBlob": "2e1b19e16ce3950a17837cc50e8056dbb197c4c3",
-      "bytes": 1812
+      "gitBlob": "dc76d488a1fbce564ca161ec9b42e48a4932aeaf",
+      "bytes": 2133
     },
     {
       "path": "connected/live/start-v4.html",
-      "gitBlob": "2e1b19e16ce3950a17837cc50e8056dbb197c4c3",
-      "bytes": 1812
+      "gitBlob": "dc76d488a1fbce564ca161ec9b42e48a4932aeaf",
+      "bytes": 2133
     },
     {
       "path": "connected/live/start-v5.html",
-      "gitBlob": "2e1b19e16ce3950a17837cc50e8056dbb197c4c3",
-      "bytes": 1812
+      "gitBlob": "dc76d488a1fbce564ca161ec9b42e48a4932aeaf",
+      "bytes": 2133
     },
     {
       "path": "connected/live/start-v6.html",
-      "gitBlob": "2e1b19e16ce3950a17837cc50e8056dbb197c4c3",
-      "bytes": 1812
+      "gitBlob": "dc76d488a1fbce564ca161ec9b42e48a4932aeaf",
+      "bytes": 2133
     },
     {
       "path": "connected/live/sw.js",
       "gitBlob": "74d8fcfe202304bcc0a155a625e959f30b8042a3",
       "bytes": 658
+    },
+    {
+      "path": "favicon.ico",
+      "gitBlob": "201ae12337ca83d483d12907e2709a9889a51ef4",
+      "bytes": 30262
+    },
+    {
+      "path": "favicon.png",
+      "gitBlob": "40f4d13803bc2137fe318100dd6e98536410f642",
+      "bytes": 30240
     }
   ],
-  "note": "Prioritize record writes over in-flight previews; retry definitive BUSY with the same operation ID. No direct production mutation or GAS change."
+  "note": "Safari conventional favicon and Apple touch icon paths; existing application modules and authentication unchanged."
 }
