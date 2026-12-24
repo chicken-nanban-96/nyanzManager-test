@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "mode": "LIVE_PRIVATE",
+  "sourceCommit": "449c75ae85769bfa289ee893b0ff0e092ed4657e",
+  "release": "live-449c75a-01",
+  "files": [
+    {
+      "path": "connected/live/icon-192.png",
+      "gitBlob": "3e653f2dc5076a02f02bcaafb9a27609d33a550a",
+      "bytes": 1566
+    },
+    {
+      "path": "connected/live/icon-512.png",
+      "gitBlob": "2c41066508fee39a24d4ee0a8072a3d29c99a930",
+      "bytes": 4637
+    },
+    {
+      "path": "connected/live/index.html",
+      "gitBlob": "6935b438772120b7cb515c2071d2e597ad1c357e",
+      "bytes": 1445
+    },
+    {
+      "path": "connected/live/manifest.webmanifest",
+      "gitBlob": "34585cfeb8c039591f7831cdc24fd8b9f6d57556",
+      "bytes": 412
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/app-context.mjs",
+      "gitBlob": "61e8f6e4a5f4aad022cb39092b2e5f89fc09087a",
+      "bytes": 382
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/app.css",
+      "gitBlob": "a68c4b01ec5c86c401b1d4a1ac1d4aac7abcd5a9",
+      "bytes": 21569
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/app.mjs",
+      "gitBlob": "0e15a45a428e3a1eda533c50ad6b83be25582c5f",
+      "bytes": 215380
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/command-client.mjs",
+      "gitBlob": "7eea40f9c838afcd72b515fcc2c9bb6a18386df1",
+      "bytes": 2128
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/connected-data.mjs",
+      "gitBlob": "3072f910e3ef9faabf2b10215e4148e113a2353f",
+      "bytes": 21204
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/connected-google-config.mjs",
+      "gitBlob": "ddc8e56757e93c3c0b28f0fdf56c50eefd3c7baa",
+      "bytes": 334
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/connected-google.mjs",
+      "gitBlob": "77ff1cf560aff8ac8d8cf661fd7cd1af82b31bf5",
+      "bytes": 3240
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/connected-import.mjs",
+      "gitBlob": "e14197558ae2c7fe26bf26ba0f0d9665563a0ec8",
+      "bytes": 35484
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/connected-media.mjs",
+      "gitBlob": "6d2e42b2f187608fe0382c953cc9d79a545a144a",
+      "bytes": 12061
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/connected-start.mjs",
+      "gitBlob": "67e87ec365e9798d00335136ce944f65690b815f",
+      "bytes": 558
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/data.mjs",
+      "gitBlob": "487d5803efd3fcb9545396f3d1331a9850a9a97a",
+      "bytes": 26235
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/google-connected-auth.mjs",
+      "gitBlob": "5610cbc7297a69292b9e6dd5ee07d49ec1e5be03",
+      "bytes": 5336
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/local-notifications.mjs",
+      "gitBlob": "3c8c6c9dc4080d73930abcdde2eb5f2cebbe5d08",
+      "bytes": 2557
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/maintenance.mjs",
+      "gitBlob": "200f72fe2b6d87198d571589e13c3eb9d0ef1e9f",
+      "bytes": 6418
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/media.mjs",
+      "gitBlob": "348e7a4f1e6abce374b7c7981c7da671ee05b84a",
+      "bytes": 3975
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/rich.mjs",
+      "gitBlob": "ebbcf1d4ed691c61c0bde7c4fb57ffc6ea316b00",
+      "bytes": 3312
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/app/zip.mjs",
+      "gitBlob": "023b136efecc93236e9fc43261665f89e2e0fe04",
+      "bytes": 8915
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p03/domain-v012.mjs",
+      "gitBlob": "3bda7f9a6f34d2fb5e99086d5000f38852fd57b9",
+      "bytes": 17014
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p04/medical.mjs",
+      "gitBlob": "0b048f1f508ec8a9d750f01c0d2a0035104c0a65",
+      "bytes": 27874
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p05/notes.mjs",
+      "gitBlob": "ab6e9212cc09c119d4009b76ef3d9e6d9a9db586",
+      "bytes": 22893
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p06/editor.mjs",
+      "gitBlob": "5004d4869ad2168da2fd150ec1ea0f51e0e7e076",
+      "bytes": 7620
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p07/retention.mjs",
+      "gitBlob": "08f516352ab26b5734ec547c957c4b9de4495a49",
+      "bytes": 12737
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p08/notifications.mjs",
+      "gitBlob": "639067bb8d018d25f8370fc58d3f78b5e62ef5f2",
+      "bytes": 8530
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p09/import-archive.mjs",
+      "gitBlob": "c5477173d2764a794d3a75f0c256f5c6ac0c7b8e",
+      "bytes": 9181
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p09/import-model.mjs",
+      "gitBlob": "77ecce421680b1f868147230b9729ba6251beb5b",
+      "bytes": 6371
+    },
+    {
+      "path": "connected/live/releases/live-449c75a-01/p09/import.mjs",
+      "gitBlob": "86939c9487b7e2691c19a41f4a656d34a6acdad9",
+      "bytes": 23415
+    },
+    {
+      "path": "connected/live/sw.js",
+      "gitBlob": "74d8fcfe202304bcc0a155a625e959f30b8042a3",
+      "bytes": 658
+    }
+  ],
+  "note": "Live browser package uses existing test-repository PWA icons; configuration contains public OAuth client ID and API URL only."
+}
