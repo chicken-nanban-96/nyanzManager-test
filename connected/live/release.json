@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "mode": "LIVE_PRIVATE",
-  "sourceCommit": "cd3d159d24574b12ef824bce30c44faa721caa07",
-  "release": "live-8e147b1-37",
+  "sourceCommit": "66fc1a8caf9e16587073ead09225c6902265d27c",
+  "release": "live-66fc1a8-38",
   "files": [
     {
       "path": "apple-touch-icon-precomposed.png",
@@ -56,7 +56,7 @@
     },
     {
       "path": "connected/live/index.html",
-      "gitBlob": "25d5befb23c958a5b7cde6b4ba820423efbe14a1",
+      "gitBlob": "50774bc046e7f288aad9c3f96a796574789f8176",
       "bytes": 2504
     },
     {
@@ -65,153 +65,153 @@
       "bytes": 424
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/app-context.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/app-context.mjs",
       "gitBlob": "61e8f6e4a5f4aad022cb39092b2e5f89fc09087a",
       "bytes": 382
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/app.css",
-      "gitBlob": "f726569d86c97c72eeb121c1c9249b27d04a2d30",
-      "bytes": 46223
+      "path": "connected/live/releases/live-66fc1a8-38/app/app.css",
+      "gitBlob": "b86257bc02bff09ecdc85e593e30c34428c1ec3b",
+      "bytes": 46648
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/app.mjs",
-      "gitBlob": "56f467d1e47f890510caedbd0b6ba621fb512cd2",
-      "bytes": 252240
+      "path": "connected/live/releases/live-66fc1a8-38/app/app.mjs",
+      "gitBlob": "3dbec09ad09c945e5b407295992e1f7144c8982a",
+      "bytes": 252210
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/command-client.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/command-client.mjs",
       "gitBlob": "17380e3142159dbf4c58db445bbe0accba9337fc",
       "bytes": 2184
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/connected-data.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/connected-data.mjs",
       "gitBlob": "8af2922faab04a7461ae30505db08b00c5117d06",
       "bytes": 27403
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/connected-google-config.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/connected-google-config.mjs",
       "gitBlob": "ddc8e56757e93c3c0b28f0fdf56c50eefd3c7baa",
       "bytes": 334
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/connected-google.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/connected-google.mjs",
       "gitBlob": "2b7507a13bdb7a67471ec3131b82733436e67ec7",
       "bytes": 4869
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/connected-import.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/connected-import.mjs",
       "gitBlob": "f140a98aa3db8029f6d88f2677aeb728bdc7ffb7",
       "bytes": 35540
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/connected-media.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/connected-media.mjs",
       "gitBlob": "677f66eac22bc6d4c3dd94ee782da167fe0172da",
       "bytes": 12484
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/connected-start.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/connected-start.mjs",
       "gitBlob": "67e87ec365e9798d00335136ce944f65690b815f",
       "bytes": 558
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/data.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/data.mjs",
       "gitBlob": "a979b7cc95f1b1fe4aeec0586a23a201b553a99e",
       "bytes": 26310
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/google-connected-auth.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/google-connected-auth.mjs",
       "gitBlob": "24bb2131d9d1167afb6278eda7b46a1c5136b53d",
       "bytes": 7459
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/local-notifications.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/local-notifications.mjs",
       "gitBlob": "3c8c6c9dc4080d73930abcdde2eb5f2cebbe5d08",
       "bytes": 2557
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/maintenance.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/maintenance.mjs",
       "gitBlob": "200f72fe2b6d87198d571589e13c3eb9d0ef1e9f",
       "bytes": 6418
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/media.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/media.mjs",
       "gitBlob": "348e7a4f1e6abce374b7c7981c7da671ee05b84a",
       "bytes": 3975
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/rich.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/rich.mjs",
       "gitBlob": "ebbcf1d4ed691c61c0bde7c4fb57ffc6ea316b00",
       "bytes": 3312
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/app/zip.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/app/zip.mjs",
       "gitBlob": "023b136efecc93236e9fc43261665f89e2e0fe04",
       "bytes": 8915
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p03/domain-v012.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p03/domain-v012.mjs",
       "gitBlob": "3bda7f9a6f34d2fb5e99086d5000f38852fd57b9",
       "bytes": 17014
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p04/medical.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p04/medical.mjs",
       "gitBlob": "310a5ad4a05d0a0d492ed1553419d5ce7bfcc1df",
       "bytes": 27911
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p05/notes.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p05/notes.mjs",
       "gitBlob": "321a4a1adb51167b4266e0a94cc7633914348557",
       "bytes": 22931
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p06/editor.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p06/editor.mjs",
       "gitBlob": "5004d4869ad2168da2fd150ec1ea0f51e0e7e076",
       "bytes": 7620
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p07/retention.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p07/retention.mjs",
       "gitBlob": "08f516352ab26b5734ec547c957c4b9de4495a49",
       "bytes": 12737
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p08/notifications.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p08/notifications.mjs",
       "gitBlob": "639067bb8d018d25f8370fc58d3f78b5e62ef5f2",
       "bytes": 8530
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p09/import-archive.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p09/import-archive.mjs",
       "gitBlob": "c5477173d2764a794d3a75f0c256f5c6ac0c7b8e",
       "bytes": 9181
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p09/import-model.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p09/import-model.mjs",
       "gitBlob": "77ecce421680b1f868147230b9729ba6251beb5b",
       "bytes": 6371
     },
     {
-      "path": "connected/live/releases/live-8e147b1-37/p09/import.mjs",
+      "path": "connected/live/releases/live-66fc1a8-38/p09/import.mjs",
       "gitBlob": "86939c9487b7e2691c19a41f4a656d34a6acdad9",
       "bytes": 23415
     },
     {
       "path": "connected/live/start-v3.html",
-      "gitBlob": "25d5befb23c958a5b7cde6b4ba820423efbe14a1",
+      "gitBlob": "50774bc046e7f288aad9c3f96a796574789f8176",
       "bytes": 2504
     },
     {
       "path": "connected/live/start-v4.html",
-      "gitBlob": "25d5befb23c958a5b7cde6b4ba820423efbe14a1",
+      "gitBlob": "50774bc046e7f288aad9c3f96a796574789f8176",
       "bytes": 2504
     },
     {
       "path": "connected/live/start-v5.html",
-      "gitBlob": "25d5befb23c958a5b7cde6b4ba820423efbe14a1",
+      "gitBlob": "50774bc046e7f288aad9c3f96a796574789f8176",
       "bytes": 2504
     },
     {
       "path": "connected/live/start-v6.html",
-      "gitBlob": "25d5befb23c958a5b7cde6b4ba820423efbe14a1",
+      "gitBlob": "50774bc046e7f288aad9c3f96a796574789f8176",
       "bytes": 2504
     },
     {
@@ -230,7 +230,7 @@
       "bytes": 30240
     }
   ],
-  "note": "Branded logout screen with requested farewell, existing icon, navigation hidden and explicit unconfirmed-session warning; doctor correction unchanged.",
-  "uiVersion": "ver.37",
+  "note": "One full-width attachment selection and two direct capture shortcuts; same underlying media behavior and private OAuth configuration.",
+  "uiVersion": "ver.38",
   "updatedAt": "2026-12-26"
 }
