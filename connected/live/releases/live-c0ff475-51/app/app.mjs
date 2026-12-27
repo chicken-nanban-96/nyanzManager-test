@@ -604,7 +604,7 @@ function mediaOperationError(id,message,target=null){
  d.innerHTML='<div class="section-head"><strong>'+E(mediaKind(activeMedia.get(id)))+'</strong>'+btn("閉じる","mediaClose")+'</div><p class="error" role="alert">'+E(message)+'</p>';if(!d.open)d.showModal();
 }
 function mediaProgress(target){return ({n,total})=>{if(!target?.isConnected||!Number.isFinite(n)||!Number.isFinite(total)||total<=0)return;target.textContent="原本を取得中 "+Math.min(100,Math.floor(100*n/total))+"%（"+(n/1048576).toFixed(1)+" / "+(total/1048576).toFixed(1)+" MB）"}}
-function watchMediaFailure(el,id,target){el.addEventListener("error",()=>{if(!el.isConnected)return;const c=el.error?.code;const msg=c===4?"この端末では動画・音声の形式に対応していない可能性があります。":c===3?"取得した動画・音声をデコードできませんでした。":"再生できませんでした。";mediaOperationError(id,msg+"（MEDIA_"+(c||"UNKNOWN")+"）",target)},{once:true})}
+function watchMediaFailure(el,id,target){if(el.tagName==="VIDEO"&&connected&&!activeMedia.thumbnailUrl(id))el.addEventListener("loadeddata",()=>{if(el.isConnected&&!activeMedia.thumbnailUrl(id))void activeMedia.preview(id).catch(()=>{})},{once:true});el.addEventListener("error",()=>{if(!el.isConnected)return;const c=el.error?.code;const msg=c===4?"この端末では動画・音声の形式に対応していない可能性があります。":c===3?"取得した動画・音声をデコードできませんでした。":"再生できませんでした。";mediaOperationError(id,msg+"（MEDIA_"+(c||"UNKNOWN")+"）",target)},{once:true})}
 async function inlineMedia(button,id){
  const card=button.closest(".native-attachment"),target=card?.querySelector(".attachment-content");if(!target)return;notice.textContent="";card.querySelector("[data-media-error]")?.remove();button.disabled=true;
  // Stop the pending lazy preview from replacing the player or its progress.
