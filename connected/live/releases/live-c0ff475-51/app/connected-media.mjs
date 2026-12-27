@@ -139,7 +139,7 @@ function createConnectedMedia({run,previewRun=run,refreshLimits=null,sendDirect,
    remember(m,b);published.add(id);return info;
   });
  }
- function thumbnailUrl(id){if(smallImage(known.get(id))&&url(id))return url(id);const u=thumbnails.get(id);if(!u)return null;thumbnails.delete(id);thumbnails.set(id,u);return u}
+ function thumbnailUrl(id){const u=thumbnails.get(id);if(u){thumbnails.delete(id);thumbnails.set(id,u);return u}if(smallImage(known.get(id))&&cache.has(id)){while(thumbnails.size>=64)dropThumbnail(thumbnails.keys().next().value);const original=makeURL(cache.get(id),known.get(id).mime);thumbnails.set(id,original);return original}return null}
  function thumbnailNeedsSync(id){return !smallImage(known.get(id))&&sharedThumbs&&published.has(id)&&thumbBytes.has(id)&&!thumbSynced.has(id)&&!thumbAttempted.has(id)}
  function storeThumb(id,b,synced=false,mime="image/jpeg"){if(!(b instanceof Uint8Array)||b.length<1||b.length>(synced?128:48)*1024||!["image/jpeg","image/png"].includes(mime)||detectMedia(b)?.mime!==mime)return no("THUMBNAIL_UNAVAILABLE");const old=thumbnailUrl(id);if(old)dropThumbnail(id);while(thumbnails.size>=64)dropThumbnail(thumbnails.keys().next().value);const u=makeURL(b,mime);thumbnails.set(id,u);thumbBytes.set(id,b);if(synced)thumbSynced.add(id);return {ok:true,data:{url:u}}}
  async function makeLocalThumb(id,b,mime,e){if(smallImage(known.get(id)))return url(id)?{ok:true,data:{url:url(id)}}:no("ORIGINAL_REQUIRED");if(thumbnailUrl(id))return {ok:true,data:{url:thumbnailUrl(id)}};let thumb;try{thumb=await (mime.startsWith("video/")?makeVideoThumbnail:makeThumbnail)(b,mime)}catch{return no("THUMBNAIL_UNAVAILABLE")}if(e!==epoch||!known.has(id))return no("CANCELLED");return storeThumb(id,thumb)}
@@ -165,7 +165,7 @@ function createConnectedMedia({run,previewRun=run,refreshLimits=null,sendDirect,
  async function preview(id,{explicit=false}={}){
   const e=epoch,m=known.get(id);if(!m||(!m.mime.startsWith("image/")&&m.mime!=="application/pdf"&&!m.mime.startsWith("video/")))return no("MEDIA_TYPE");
   const isImage=m.mime.startsWith("image/"),isVideo=m.mime.startsWith("video/"),runner=explicit?run:previewRun;
-  if(smallImage(m)){if(url(id))return {ok:true,data:{url:url(id)}};const z=await load(id,runner);return z.ok&&url(id)?{ok:true,data:{url:url(id)}}:z}
+  if(smallImage(m)){const cached=thumbnailUrl(id);if(cached)return {ok:true,data:{url:cached}};const z=await load(id,runner);if(z.ok&&thumbnailUrl(id))return {ok:true,data:{url:thumbnailUrl(id)}};if(!z.ok&&!["BUSY","CANCELLED","UNAUTHENTICATED","SESSION_EXPIRED","FORBIDDEN","NOT_FOUND"].includes(z.code)){const fallback=await sharedPreview(id,false,runner);if(fallback.ok)return fallback}return z.ok?no("THUMBNAIL_UNAVAILABLE"):z}
   let prior=thumbnailUrl(id);
   // Prefer bytes already in memory. Never fetch the original again just to
   // create its thumbnail, and don't block the foreground to sync a preview.
@@ -209,13 +209,13 @@ function createConnectedMedia({run,previewRun=run,refreshLimits=null,sendDirect,
    if(e!==epoch)return new Map(ids.map(id=>[id,no("CANCELLED")]));
    if(!z.ok){if(["NOT_IMPLEMENTED","OUTCOME_UNKNOWN","PAYLOAD_TOO_LARGE","VALIDATION_ERROR"].includes(z.code)){batchPreview=false;local.push(...keys)}else for(const id of keys)out.set(id,z);continue}
    const items=z.data?.items;
-   if(!Array.isArray(items)||items.length!==keys.length||items.some((v,j)=>v?.id!==keys[j])){for(const id of keys)out.set(id,no("INVALID_MEDIA"));continue}
+   if(!Array.isArray(items)||items.length!==keys.length||items.some((v,j)=>v?.id!==keys[j])){batchPreview=false;local.push(...keys);continue}
    for(const item of items){
     const id=item.id,m=known.get(id);if(!m){out.set(id,no("CANCELLED"));continue}
-    if(!item.ok){if(["THUMBNAIL_NOT_FOUND","THUMBNAIL_UNAVAILABLE","NOT_IMPLEMENTED"].includes(item.code)&&m.mime.startsWith("image/")&&m.size<=cacheLimit){local.push(id)}else out.set(id,item);continue}
-    if(item.original!==smallImage(m)){out.set(id,no("INVALID_MEDIA"));continue}
-    if(item.original){const r=await acceptNative(id,item,e);out.set(id,r.ok?{ok:true,data:{url:url(id)}}:r)}
-    else out.set(id,await acceptThumb(id,item,e));
+    if(!item.ok){if(!["BUSY","CANCELLED","UNAUTHENTICATED","SESSION_EXPIRED","FORBIDDEN","NOT_FOUND"].includes(item.code)&&m.mime.startsWith("image/")&&m.size<=cacheLimit){local.push(id)}else out.set(id,item);continue}
+    if(item.original!==smallImage(m)){local.push(id);continue}
+    if(item.original){const r=await acceptNative(id,item,e);if(r.ok&&thumbnailUrl(id))out.set(id,{ok:true,data:{url:thumbnailUrl(id)}});else if(m.mime.startsWith("image/")&&m.size<=cacheLimit)local.push(id);else out.set(id,r.ok?no("THUMBNAIL_UNAVAILABLE"):r)}
+    else{const r=await acceptThumb(id,item,e);if(!r.ok&&m.mime.startsWith("image/")&&m.size<=cacheLimit)local.push(id);else out.set(id,r)}
    }
   }
   for(const id of local){if(e!==epoch){out.set(id,no("CANCELLED"));continue}out.set(id,await preview(id))}
