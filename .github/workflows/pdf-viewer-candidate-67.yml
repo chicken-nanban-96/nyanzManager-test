@@ -1,0 +1,25 @@
+name: Package and test PDF viewer candidate
+on:
+  push:
+    branches: [pdf-viewer-candidate-67]
+permissions:
+  contents: write
+jobs:
+  package:
+    if: "!contains(github.event.head_commit.message, '[pdf-vendor-complete]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/package-pdf-viewer-67.mjs
+      - run: node scripts/test-pdf-viewer-67.mjs
+      - name: Commit only tested assets to the candidate branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add connected/live/release.json connected/live/releases/gcs-live-bfe60e9987-67/app/pdf-engine.mjs connected/live/releases/gcs-live-bfe60e9987-67/app/pdfjs
+          git commit -m "Vendor tested self-hosted PDF.js [pdf-vendor-complete]"
+          git push origin HEAD:pdf-viewer-candidate-67
