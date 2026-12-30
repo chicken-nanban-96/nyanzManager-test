@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "mode": "LIVE_PRIVATE",
-  "sourceCommit": "dbaf861ee8e1090240b382911868a17579f4503d",
-  "release": "gcs-live-dbaf861ee8-79",
+  "sourceCommit": "d388365d8e1eed6d60833e0178e997abb9d55d37",
+  "release": "gcs-live-d388365d8e-80",
   "files": [
     {
       "path": "apple-touch-icon-precomposed.png",
@@ -56,7 +56,7 @@
     },
     {
       "path": "connected/live/index.html",
-      "gitBlob": "04d7e104196363b5519c65d6c10b119cc6221b21",
+      "gitBlob": "adc2e9dbbe24be1600a7b31148ce191ec678c3b1",
       "bytes": 2775
     },
     {
@@ -65,1238 +65,1238 @@
       "bytes": 424
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/app-context.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/app-context.mjs",
       "gitBlob": "61e8f6e4a5f4aad022cb39092b2e5f89fc09087a",
       "bytes": 382
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/app.css",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/app.css",
       "gitBlob": "2bb5606c9dc3aae95ea47b5acec69077ef8ca820",
       "bytes": 52653
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/app.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/app.mjs",
       "gitBlob": "98be074bf393f5afbc446e2bd6cc48fb5d060942",
       "bytes": 270539
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/command-client.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/command-client.mjs",
       "gitBlob": "aa6e9ecf34a0939e47cd17bb65bcfd82ea013602",
       "bytes": 2511
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/connected-data.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/connected-data.mjs",
       "gitBlob": "278563fac8b56491dfcb25489886e620a18987b9",
       "bytes": 31134
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/connected-google-config.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/connected-google-config.mjs",
       "gitBlob": "ddc8e56757e93c3c0b28f0fdf56c50eefd3c7baa",
       "bytes": 334
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/connected-google.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/connected-google.mjs",
       "gitBlob": "b0cc5e6db24c027ae50af7636106ce174b6ab05b",
       "bytes": 5166
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/connected-import.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/connected-import.mjs",
       "gitBlob": "f140a98aa3db8029f6d88f2677aeb728bdc7ffb7",
       "bytes": 35540
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/connected-media.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/connected-media.mjs",
       "gitBlob": "9ad70f29e06e8670dab518b3c3416e1bd4156440",
       "bytes": 31255
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/connected-start.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/connected-start.mjs",
       "gitBlob": "b7ab4a47c608d49385af83512424979e5c9acf5e",
       "bytes": 587
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/data.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/data.mjs",
       "gitBlob": "b08415d48063927f76ef5a08dd1caf6fe60d5756",
       "bytes": 26370
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/document-scan.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/document-scan.mjs",
       "gitBlob": "2a2a71a086b08c0fcc3df993003091cf994de42d",
       "bytes": 13722
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/gcs-signed-media.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/gcs-signed-media.mjs",
       "gitBlob": "662b0d49a0b93b7dd736f03225ed818716f4f15d",
       "bytes": 1093
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/google-connected-auth.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/google-connected-auth.mjs",
       "gitBlob": "e566ff16f13756e33672684a2c0a436637287065",
       "bytes": 8051
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/incremental-sha256.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/incremental-sha256.mjs",
       "gitBlob": "1d405c87bc39a51a65294afcb0742ab434b4606c",
       "bytes": 3752
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/inline-pdf.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/inline-pdf.mjs",
       "gitBlob": "1a55628e6a1478822a7085f7004c1f699d85418f",
       "bytes": 5678
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/large-media-client.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/large-media-client.mjs",
       "gitBlob": "081425ff67f5149c636520dfd62d0948653a1920",
       "bytes": 6517
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/local-notifications.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/local-notifications.mjs",
       "gitBlob": "3c8c6c9dc4080d73930abcdde2eb5f2cebbe5d08",
       "bytes": 2557
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/maintenance.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/maintenance.mjs",
       "gitBlob": "200f72fe2b6d87198d571589e13c3eb9d0ef1e9f",
       "bytes": 6418
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/media.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/media.mjs",
       "gitBlob": "348e7a4f1e6abce374b7c7981c7da671ee05b84a",
       "bytes": 3975
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdf-engine.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdf-engine.mjs",
       "gitBlob": "78f0aae73ec03370b2518d8505dc9cf1fdd2e231",
       "bytes": 563
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/78-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/78-EUC-H.bcmap",
       "gitBlob": "2655fc70ae706c7ba52a5d647cbfdfad6072c697",
       "bytes": 2404
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/78-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/78-EUC-V.bcmap",
       "gitBlob": "f1ed8538287499647d923d7d8f517a00cdac4e3a",
       "bytes": 173
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/78-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/78-H.bcmap",
       "gitBlob": "39e89d3339c74cbe06e7e4f76d60bf3556b0d4b6",
       "bytes": 2379
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/78-RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/78-RKSJ-H.bcmap",
       "gitBlob": "e4167cb51f66c60ef7d9500b450303b5da175574",
       "bytes": 2398
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/78-RKSJ-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/78-RKSJ-V.bcmap",
       "gitBlob": "50b1646e94bba61b3242a680fe3023337e191123",
       "bytes": 173
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/78-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/78-V.bcmap",
       "gitBlob": "d7af99b5e2ae9a21d534f1965c35a2b572143322",
       "bytes": 169
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/78ms-RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/78ms-RKSJ-H.bcmap",
       "gitBlob": "37077d01e26f9ee2427592f6deebb145d628e731",
       "bytes": 2651
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/78ms-RKSJ-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/78ms-RKSJ-V.bcmap",
       "gitBlob": "acf23231aea22e1a95761f7eafd35f1d42ea6b84",
       "bytes": 290
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/83pv-RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/83pv-RKSJ-H.bcmap",
       "gitBlob": "2359bc529d160857cce4c1d1bfca1322290205c1",
       "bytes": 905
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/90ms-RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/90ms-RKSJ-H.bcmap",
       "gitBlob": "af8293829c90ce63cc4c5eda0318003785ffcba1",
       "bytes": 721
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/90ms-RKSJ-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/90ms-RKSJ-V.bcmap",
       "gitBlob": "780549de19de05b6cbea4ccd4737351bc9ff6104",
       "bytes": 290
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/90msp-RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/90msp-RKSJ-H.bcmap",
       "gitBlob": "bfd3119c62d9976dde9b1e59c572c678cf5811a0",
       "bytes": 715
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/90msp-RKSJ-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/90msp-RKSJ-V.bcmap",
       "gitBlob": "25ef14ab4af42f4b70ccac76cddac8f3b22d8813",
       "bytes": 291
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/90pv-RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/90pv-RKSJ-H.bcmap",
       "gitBlob": "02f713bb838a8cd46f5b262c934d0edc8c6e8fe9",
       "bytes": 982
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/90pv-RKSJ-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/90pv-RKSJ-V.bcmap",
       "gitBlob": "d08e0cc5d98b2d933ab848c69dd6c504fbf1787d",
       "bytes": 260
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Add-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Add-H.bcmap",
       "gitBlob": "59442acafb613b0c090314379f9f4c2fa134a1a1",
       "bytes": 2419
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Add-RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Add-RKSJ-H.bcmap",
       "gitBlob": "a3065e441a0e1f1a65e9109ec9bc4f826fccac24",
       "bytes": 2413
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Add-RKSJ-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Add-RKSJ-V.bcmap",
       "gitBlob": "040014cfc0880371c20a89212942727c5dc30a78",
       "bytes": 287
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Add-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Add-V.bcmap",
       "gitBlob": "2f816d320f08b8671498299c4d00e4564d2ece6c",
       "bytes": 282
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-CNS1-0.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-CNS1-0.bcmap",
       "gitBlob": "88ec04af49d1e8ab6038e3b36dd28daf4dcf0119",
       "bytes": 317
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-CNS1-1.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-CNS1-1.bcmap",
       "gitBlob": "03a501477c91d8156723f0c274a37d397ed65bad",
       "bytes": 371
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-CNS1-2.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-CNS1-2.bcmap",
       "gitBlob": "2aa95141f9f5802818e34b0aa626e34e7cfee805",
       "bytes": 376
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-CNS1-3.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-CNS1-3.bcmap",
       "gitBlob": "86d8b8c79cfa3907281aa3f25a46f178b87aedfa",
       "bytes": 401
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-CNS1-4.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-CNS1-4.bcmap",
       "gitBlob": "f50fc6c14e67a228c4ba9a61b1357c16410e8228",
       "bytes": 405
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-CNS1-5.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-CNS1-5.bcmap",
       "gitBlob": "6caf4a83146a60a2db652647b9cfed5fb71bd97c",
       "bytes": 406
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-CNS1-6.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-CNS1-6.bcmap",
       "gitBlob": "b77fb0705c28d647d0bf7b25246af566a791b2ec",
       "bytes": 406
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-CNS1-UCS2.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-CNS1-UCS2.bcmap",
       "gitBlob": "69d79a2c2c2b00207ab27b68ebf4404aa17c6f2c",
       "bytes": 41193
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-GB1-0.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-GB1-0.bcmap",
       "gitBlob": "36101083fa8fd22399728ccf533c48e830781de0",
       "bytes": 217
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-GB1-1.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-GB1-1.bcmap",
       "gitBlob": "707bb1065c76d69551c287141cb258519132ef8e",
       "bytes": 250
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-GB1-2.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-GB1-2.bcmap",
       "gitBlob": "f7648cc3ff02c44e9594ccbd71deec742e253c2f",
       "bytes": 465
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-GB1-3.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-GB1-3.bcmap",
       "gitBlob": "852145890ede3dc04339de284993da270d62311d",
       "bytes": 470
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-GB1-4.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-GB1-4.bcmap",
       "gitBlob": "e40c63ab1e5c240841f3b465ade920d60be6328f",
       "bytes": 601
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-GB1-5.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-GB1-5.bcmap",
       "gitBlob": "d7623b500232b6e62f29c2c232e6c2469a527314",
       "bytes": 625
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-GB1-UCS2.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-GB1-UCS2.bcmap",
       "gitBlob": "7586525936cc5398b86d3752a4eb45b15825b25c",
       "bytes": 33974
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Japan1-0.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Japan1-0.bcmap",
       "gitBlob": "f0e94ec196757e8660b567d8ece7f99869927913",
       "bytes": 225
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Japan1-1.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Japan1-1.bcmap",
       "gitBlob": "dad42c5ad7dad57954fc9a051ee7e222e83bee45",
       "bytes": 226
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Japan1-2.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Japan1-2.bcmap",
       "gitBlob": "090819a064533f20aa68f562275556397683ae81",
       "bytes": 233
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Japan1-3.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Japan1-3.bcmap",
       "gitBlob": "087dfc155860e65d2dc828dd432ffe88239fde23",
       "bytes": 242
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Japan1-4.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Japan1-4.bcmap",
       "gitBlob": "46aa9bffe576e9a8b714646aed7f9e1a4e99dfe2",
       "bytes": 337
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Japan1-5.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Japan1-5.bcmap",
       "gitBlob": "5b4b65cc6292a5ba7d89e976565bf08814bb88b6",
       "bytes": 430
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Japan1-6.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Japan1-6.bcmap",
       "gitBlob": "e77d699ab6a1bfd1e3eab6db428222e108342aec",
       "bytes": 485
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Japan1-UCS2.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Japan1-UCS2.bcmap",
       "gitBlob": "128a14107750da2939d920c3e0802798c36f2e18",
       "bytes": 40951
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Korea1-0.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Korea1-0.bcmap",
       "gitBlob": "cef1a9985191f53c4a8a35811d1caeecdd1a1820",
       "bytes": 241
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Korea1-1.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Korea1-1.bcmap",
       "gitBlob": "11ffa36df8404ab970df2a24b2d80b1dc6348436",
       "bytes": 386
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Korea1-2.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Korea1-2.bcmap",
       "gitBlob": "3172308c79d57147cdbe05930228043faa48ca54",
       "bytes": 391
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Adobe-Korea1-UCS2.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Adobe-Korea1-UCS2.bcmap",
       "gitBlob": "f3371c0cbd14c89a7d2b5a72e4e4f9cdc6d6017e",
       "bytes": 23293
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/B5-H.bcmap",
       "gitBlob": "beb4d228104cd985130e6eed7ccabdb63e94ce27",
       "bytes": 1086
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/B5-V.bcmap",
       "gitBlob": "2d4f87d5035f03485616d4986b6373fa0820d0af",
       "bytes": 142
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/B5pc-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/B5pc-H.bcmap",
       "gitBlob": "ce0013167f852a873b639e301088c094d468a750",
       "bytes": 1099
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/B5pc-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/B5pc-V.bcmap",
       "gitBlob": "73b99ff2fbca40e7ca5501f61e3f2f29c1fc1af6",
       "bytes": 144
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/CNS-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/CNS-EUC-H.bcmap",
       "gitBlob": "61d1d0cb001dd484630e52eb7e47eaabbdee62cd",
       "bytes": 1780
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/CNS-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/CNS-EUC-V.bcmap",
       "gitBlob": "1a393a51e079d1b5e7898423463fac5e87170da2",
       "bytes": 1920
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/CNS1-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/CNS1-H.bcmap",
       "gitBlob": "f738e218ae2b4e9c33a1833a49fe20027e869aa1",
       "bytes": 706
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/CNS1-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/CNS1-V.bcmap",
       "gitBlob": "9c3169f0d9a083b462427bf4e46a25296ebbd862",
       "bytes": 143
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/CNS2-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/CNS2-H.bcmap",
       "gitBlob": "c89b3527fe57ad3b32061f36b73c756ead3fb071",
       "bytes": 504
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/CNS2-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/CNS2-V.bcmap",
       "gitBlob": "7588cec83e271feb04e3c7f3a6ee3a4c153f2052",
       "bytes": 93
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/ETen-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/ETen-B5-H.bcmap",
       "gitBlob": "c2d77462d298cdb261f5e2eed5218fcba35cbe4e",
       "bytes": 1125
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/ETen-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/ETen-B5-V.bcmap",
       "gitBlob": "89bff159ec62cc86b7c4a3258ee0455cab10b76a",
       "bytes": 158
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/ETenms-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/ETenms-B5-H.bcmap",
       "gitBlob": "a7d69db5e32646c3fecf51bd03dc1a61c8189fae",
       "bytes": 101
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/ETenms-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/ETenms-B5-V.bcmap",
       "gitBlob": "adc5d618d6912cb3a67e4745b63764120f93d17f",
       "bytes": 172
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/ETHK-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/ETHK-B5-H.bcmap",
       "gitBlob": "cb29415de4f5a669c1b47e34ab889b5fdee6e428",
       "bytes": 4426
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/ETHK-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/ETHK-B5-V.bcmap",
       "gitBlob": "f09aec6318dbec88491e3e488526882eaa930f37",
       "bytes": 158
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/EUC-H.bcmap",
       "gitBlob": "e92ea5b3b99b1f20d31c9760481de0472e72685b",
       "bytes": 578
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/EUC-V.bcmap",
       "gitBlob": "7a7c183228dfdc5c236b7914ca68298520ac60a1",
       "bytes": 170
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Ext-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Ext-H.bcmap",
       "gitBlob": "3b5cde44dbaf7f78c716c3705590ae28e9bed265",
       "bytes": 2536
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Ext-RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Ext-RKSJ-H.bcmap",
       "gitBlob": "ea4d2d97b8bc1df2abebce0d4f8c58789f723eb1",
       "bytes": 2542
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Ext-RKSJ-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Ext-RKSJ-V.bcmap",
       "gitBlob": "3457c2770913963731993654c838df133deabbb3",
       "bytes": 218
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Ext-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Ext-V.bcmap",
       "gitBlob": "4999ca40412b66e87c56870c80cff32212483ee8",
       "bytes": 215
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GB-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GB-EUC-H.bcmap",
       "gitBlob": "e39908b9844939a3c6d6baccced5771b8c1b1b2d",
       "bytes": 549
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GB-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GB-EUC-V.bcmap",
       "gitBlob": "d5be5446aa40898742183202ce0624b8acee5234",
       "bytes": 179
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GB-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GB-H.bcmap",
       "gitBlob": "39189c54e363ebe2ea542addd6b629bdacd0e8e9",
       "bytes": 528
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GB-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GB-V.bcmap",
       "gitBlob": "310834512ffe49cbb7ca903abc2dc1aaa934e6f4",
       "bytes": 175
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBK-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBK-EUC-H.bcmap",
       "gitBlob": "05fff7e8254c995031783fb3b4892d58a6b176ac",
       "bytes": 14692
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBK-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBK-EUC-V.bcmap",
       "gitBlob": "0cdf6bed6d450473f92e691e9015e4028113607e",
       "bytes": 180
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBK2K-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBK2K-H.bcmap",
       "gitBlob": "46f6ba5967cdfb381f001eb1193f17b43d943962",
       "bytes": 19662
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBK2K-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBK2K-V.bcmap",
       "gitBlob": "d9a9479843eda25fb0a8fd69fb302740813d925f",
       "bytes": 219
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBKp-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBKp-EUC-H.bcmap",
       "gitBlob": "5cb0af687ee20a10ecc367892ae49d7b1e74acd1",
       "bytes": 14686
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBKp-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBKp-EUC-V.bcmap",
       "gitBlob": "bca93b8efbb18a13e15025ad41d23db8267d2577",
       "bytes": 181
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBpc-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBpc-EUC-H.bcmap",
       "gitBlob": "c9edf67cf6d640607080ad2775c14760df77dd96",
       "bytes": 557
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBpc-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBpc-EUC-V.bcmap",
       "gitBlob": "31450c97f640ff40bd79677cd3e97f4485453d9b",
       "bytes": 181
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBT-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBT-EUC-H.bcmap",
       "gitBlob": "4b4e2d32294538b5093ed3870bb9de37abf21599",
       "bytes": 7290
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBT-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBT-EUC-V.bcmap",
       "gitBlob": "38f706699f395dcdad5c6ad93d1a9b6fe9f66c78",
       "bytes": 180
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBT-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBT-H.bcmap",
       "gitBlob": "8437ac33771536813228e3f9c1cb6c35af3acc72",
       "bytes": 7269
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBT-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBT-V.bcmap",
       "gitBlob": "697ab4a8e756204de9d089c8c136579973c9c0c6",
       "bytes": 176
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBTpc-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBTpc-EUC-H.bcmap",
       "gitBlob": "f6e50e89363483070b25106b94f729ae38587d28",
       "bytes": 7298
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/GBTpc-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/GBTpc-EUC-V.bcmap",
       "gitBlob": "6c0d71a2d04473870c60dc59342400fe1b4ccc48",
       "bytes": 182
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/H.bcmap",
       "gitBlob": "7b24ea4629d0d4cc9f0cd5852edde324156ef0b1",
       "bytes": 553
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Hankaku.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Hankaku.bcmap",
       "gitBlob": "4b8ec7fcef466bc4090dc13c8edb354cb94d0b67",
       "bytes": 132
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Hiragana.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Hiragana.bcmap",
       "gitBlob": "17e983e77264c62ee149d1c8ec576a23e8f90eda",
       "bytes": 124
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKdla-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKdla-B5-H.bcmap",
       "gitBlob": "7d30c0500520d563d0e5891c8f4781c61ddcca5e",
       "bytes": 2654
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKdla-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKdla-B5-V.bcmap",
       "gitBlob": "78946940d68cdd2ea1bec1230b1eb0b19b8d5deb",
       "bytes": 148
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKdlb-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKdlb-B5-H.bcmap",
       "gitBlob": "d829a231015161e107123e211d4a78110daab6bf",
       "bytes": 2414
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKdlb-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKdlb-B5-V.bcmap",
       "gitBlob": "2b572b50a47f09a51c777efabcaf6a9e3faa26c2",
       "bytes": 148
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKgccs-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKgccs-B5-H.bcmap",
       "gitBlob": "971a4f23f791f75d4e604ad717735ee55529eda5",
       "bytes": 2292
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKgccs-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKgccs-B5-V.bcmap",
       "gitBlob": "d353ca256b54236a4acefafdbc08e5b719892014",
       "bytes": 149
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKm314-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKm314-B5-H.bcmap",
       "gitBlob": "576dc01112bd7f28c30804661f546ece203c53d8",
       "bytes": 1772
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKm314-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKm314-B5-V.bcmap",
       "gitBlob": "0e96d0e228e0608f77f035655140c6a235d4ea56",
       "bytes": 149
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKm471-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKm471-B5-H.bcmap",
       "gitBlob": "11d170c75ed8696f0705f9fb9f5afcf3b0aff4c9",
       "bytes": 2171
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKm471-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKm471-B5-V.bcmap",
       "gitBlob": "54959bf9e776c990460f2582adee80d317062d20",
       "bytes": 149
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKscs-B5-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKscs-B5-H.bcmap",
       "gitBlob": "6ef7857ad17cefc4ab714d209716002317c23baa",
       "bytes": 4437
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/HKscs-B5-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/HKscs-B5-V.bcmap",
       "gitBlob": "1fb2fa2a2ecdf5abd6b7cbf2cb5f2ee4f0b11fe2",
       "bytes": 159
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Katakana.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Katakana.bcmap",
       "gitBlob": "524303c4f0c20e6cd19aa1d35805e98c2c05cb7c",
       "bytes": 100
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSC-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSC-EUC-H.bcmap",
       "gitBlob": "a45c65f008e7d6ff34edaf53af15ea471d4f6d90",
       "bytes": 1848
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSC-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSC-EUC-V.bcmap",
       "gitBlob": "0e7b21f0a612b1acc41c1b23ad0060da539eaf2b",
       "bytes": 164
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSC-H.bcmap",
       "gitBlob": "b9b22b67879d4043c75b617a24f96b0bd47cf4ca",
       "bytes": 1831
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSC-Johab-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSC-Johab-H.bcmap",
       "gitBlob": "2531ffcf41acc01338f781c845c7f50f62fcc84a",
       "bytes": 16791
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSC-Johab-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSC-Johab-V.bcmap",
       "gitBlob": "367ceb226ab1e33624b30512716a3b65feb5a100",
       "bytes": 166
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSC-V.bcmap",
       "gitBlob": "6ae2f0b6b7238adc67bd9231668d9853ea3c8e1e",
       "bytes": 160
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSCms-UHC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSCms-UHC-H.bcmap",
       "gitBlob": "a8d4240e6adb3ac1db859085b769a0715be03c72",
       "bytes": 2787
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSCms-UHC-HW-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSCms-UHC-HW-H.bcmap",
       "gitBlob": "8b4ae18fd3efdbe020e4e1407d2f65125085a71a",
       "bytes": 2789
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSCms-UHC-HW-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSCms-UHC-HW-V.bcmap",
       "gitBlob": "b655dbcfb123ed06c7eeb87dfc96ecf6759363dd",
       "bytes": 169
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSCms-UHC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSCms-UHC-V.bcmap",
       "gitBlob": "21f97f65b4a61adfa13f55d5a096ceab45eb485b",
       "bytes": 166
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSCpc-EUC-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSCpc-EUC-H.bcmap",
       "gitBlob": "e06f361eb6d429290806b9f9cd7a0aebce22be4d",
       "bytes": 2024
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/KSCpc-EUC-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/KSCpc-EUC-V.bcmap",
       "gitBlob": "f3c9113fcf0b02e1deea8246bfd27408becc8401",
       "bytes": 166
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/LICENSE",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/LICENSE",
       "gitBlob": "b1ad168ad0dd09b578cafec31d2666049b4d8718",
       "bytes": 2080
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/NWP-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/NWP-H.bcmap",
       "gitBlob": "afc5e4b05ee6f4be4f17eb616742b59aee4c5ac1",
       "bytes": 2765
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/NWP-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/NWP-V.bcmap",
       "gitBlob": "bb5785e3278ab7a24b3080cf22ea0f609aab4595",
       "bytes": 252
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/RKSJ-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/RKSJ-H.bcmap",
       "gitBlob": "fb8d298e9bb8e090139bbc5e958f11a237672825",
       "bytes": 534
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/RKSJ-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/RKSJ-V.bcmap",
       "gitBlob": "a2555a6c048de98d68f534fbba18baf4b4311e50",
       "bytes": 170
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/Roman.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/Roman.bcmap",
       "gitBlob": "f896dcf1c7fb118fc491094edd6244e16856d586",
       "bytes": 96
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniCNS-UCS2-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniCNS-UCS2-H.bcmap",
       "gitBlob": "d5db27c5cf1f5b0e66e16f6314d042a4ef707222",
       "bytes": 48280
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniCNS-UCS2-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniCNS-UCS2-V.bcmap",
       "gitBlob": "1dc9b7a21bc59b6540d55b3d8933e5a6ba9f8947",
       "bytes": 156
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniCNS-UTF16-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniCNS-UTF16-H.bcmap",
       "gitBlob": "961afefb66cb70ea2f10784029572e5f68ae4740",
       "bytes": 50419
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniCNS-UTF16-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniCNS-UTF16-V.bcmap",
       "gitBlob": "df0cffe86b5e9f154c5ef6207120d6bd43706631",
       "bytes": 156
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniCNS-UTF32-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniCNS-UTF32-H.bcmap",
       "gitBlob": "1ab18a14367cf31113eddf5ae15d9fb3549f39ab",
       "bytes": 52679
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniCNS-UTF32-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniCNS-UTF32-V.bcmap",
       "gitBlob": "ad14662e25e7a4e3bd7f543c126ac24417bc3665",
       "bytes": 160
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniCNS-UTF8-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniCNS-UTF8-H.bcmap",
       "gitBlob": "83c6bd7c4ff0abf4634765312b8a3026942d2b35",
       "bytes": 53629
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniCNS-UTF8-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniCNS-UTF8-V.bcmap",
       "gitBlob": "22a27e4ddbe26664c57f778a864b6872f6c2ba03",
       "bytes": 157
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniGB-UCS2-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniGB-UCS2-H.bcmap",
       "gitBlob": "5bd6228ce62ec10f00316b136663ed6b60ebf9e5",
       "bytes": 43366
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniGB-UCS2-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniGB-UCS2-V.bcmap",
       "gitBlob": "53c534b7fecfd84e465c8943fe3adf500a4444f4",
       "bytes": 193
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniGB-UTF16-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniGB-UTF16-H.bcmap",
       "gitBlob": "b95045b400a77419292cab245f9f66f6298dbb5d",
       "bytes": 44086
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniGB-UTF16-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniGB-UTF16-V.bcmap",
       "gitBlob": "51f023e0d609798e72d46bf41309e092d72ccb07",
       "bytes": 178
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniGB-UTF32-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniGB-UTF32-H.bcmap",
       "gitBlob": "f0dbd14f3795a40b23cbe5b826f776f4ea7cba4c",
       "bytes": 45738
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniGB-UTF32-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniGB-UTF32-V.bcmap",
       "gitBlob": "ce9c30a98541e23244876fef9dc67c2639fdd746",
       "bytes": 182
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniGB-UTF8-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniGB-UTF8-H.bcmap",
       "gitBlob": "982ca462b1b047c945d3b7b0123eb42dfd8d48cd",
       "bytes": 46837
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniGB-UTF8-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniGB-UTF8-V.bcmap",
       "gitBlob": "f78020dd4028d56497c44b7afa94985f0d18f8ce",
       "bytes": 181
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UCS2-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UCS2-H.bcmap",
       "gitBlob": "7daf56afabf65a4707d7bb06d829f56b247c9e80",
       "bytes": 25439
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UCS2-HW-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UCS2-HW-H.bcmap",
       "gitBlob": "ac9975c585ede6958758980ade161f687d40d58b",
       "bytes": 119
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UCS2-HW-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UCS2-HW-V.bcmap",
       "gitBlob": "3da0a1c62f19f720590b54fc1de7b027af100945",
       "bytes": 680
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UCS2-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UCS2-V.bcmap",
       "gitBlob": "c50b9ddfde9da7ebb2f67eba68d58fa2cdee902a",
       "bytes": 664
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UTF16-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UTF16-H.bcmap",
       "gitBlob": "6761344639bcde069cf7133d52e127536dcdd037",
       "bytes": 39443
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UTF16-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UTF16-V.bcmap",
       "gitBlob": "70bf90c0efb66da2a7aa19a820d766cfe3ef3183",
       "bytes": 643
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UTF32-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UTF32-H.bcmap",
       "gitBlob": "7a83d53ae70ca3d81cda827cc224ec8c5efa4f17",
       "bytes": 40539
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UTF32-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UTF32-V.bcmap",
       "gitBlob": "7a8713539491f51c52ba3a1525d181efd32c1f0f",
       "bytes": 677
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UTF8-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UTF8-H.bcmap",
       "gitBlob": "9f0334cac7f3852b4d06dc9e5cf0f9646ba21a5e",
       "bytes": 41695
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS-UTF8-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS-UTF8-V.bcmap",
       "gitBlob": "808a94f0fd9c3b3cb0267e5cfe4dced2e65ecb1c",
       "bytes": 678
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS2004-UTF16-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS2004-UTF16-H.bcmap",
       "gitBlob": "d768bf811ffeb0d794b732a82940fa1442af499f",
       "bytes": 39534
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS2004-UTF16-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS2004-UTF16-V.bcmap",
       "gitBlob": "3d5bf6fb4ef94b452ed1ef0df926fc2bee55e973",
       "bytes": 647
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS2004-UTF32-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS2004-UTF32-H.bcmap",
       "gitBlob": "09eee10d4fb4b9fe1e70a1ee56825a207ae8034a",
       "bytes": 40630
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS2004-UTF32-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS2004-UTF32-V.bcmap",
       "gitBlob": "6c546001331cf4f2f68563229f994b55730dfdb1",
       "bytes": 681
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS2004-UTF8-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS2004-UTF8-H.bcmap",
       "gitBlob": "1b1a64f50d204b03ef0c5575233687830a1b053a",
       "bytes": 41779
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJIS2004-UTF8-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJIS2004-UTF8-V.bcmap",
       "gitBlob": "994aa9ef9f50495a3ac558630b0234680be23c2f",
       "bytes": 682
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJISPro-UCS2-HW-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJISPro-UCS2-HW-V.bcmap",
       "gitBlob": "643f921b65819c9e8c80a97c51fc68a89053bd51",
       "bytes": 705
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJISPro-UCS2-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJISPro-UCS2-V.bcmap",
       "gitBlob": "c148f67f5e9fe4a108519eeaace89e708a51f8f5",
       "bytes": 689
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJISPro-UTF8-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJISPro-UTF8-V.bcmap",
       "gitBlob": "1849d809a679e56414f4e18dce8ca3c41109e84e",
       "bytes": 726
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJISX0213-UTF32-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJISX0213-UTF32-H.bcmap",
       "gitBlob": "a83a677c56df6f1ac395d2ba71e60a08b0985e97",
       "bytes": 40517
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJISX0213-UTF32-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJISX0213-UTF32-V.bcmap",
       "gitBlob": "f527248ad547015ad8af1181e646da3b235de08f",
       "bytes": 684
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJISX02132004-UTF32-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJISX02132004-UTF32-H.bcmap",
       "gitBlob": "e1a988dc9e80be9a0803e22d021b1e81fdcc5b94",
       "bytes": 40608
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniJISX02132004-UTF32-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniJISX02132004-UTF32-V.bcmap",
       "gitBlob": "47e054a961adb3d97caaa31c854d9b8ef4555bf9",
       "bytes": 688
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniKS-UCS2-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniKS-UCS2-H.bcmap",
       "gitBlob": "b5b94852a57b19bcb357a6cae2cae2e7910e05a1",
       "bytes": 25783
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniKS-UCS2-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniKS-UCS2-V.bcmap",
       "gitBlob": "026adcaad4c56cb1989bd31cbcf3ad21f3965a17",
       "bytes": 178
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniKS-UTF16-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniKS-UTF16-H.bcmap",
       "gitBlob": "fd4e66e81f3507b190fb2986a26a45c1c380e302",
       "bytes": 26327
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniKS-UTF16-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniKS-UTF16-V.bcmap",
       "gitBlob": "075efb7054901b1022af68e723647769cbe1d556",
       "bytes": 164
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniKS-UTF32-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniKS-UTF32-H.bcmap",
       "gitBlob": "769d2142c03b10680800b3b6ae883e27fe04c5a2",
       "bytes": 26451
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniKS-UTF32-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniKS-UTF32-V.bcmap",
       "gitBlob": "bdab208b69d287128195eccbd084c8cf4ca658c3",
       "bytes": 168
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniKS-UTF8-H.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniKS-UTF8-H.bcmap",
       "gitBlob": "6ff8674af772af896d7d33c7addc37c57822f8a2",
       "bytes": 27790
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/UniKS-UTF8-V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/UniKS-UTF8-V.bcmap",
       "gitBlob": "8dfa76a58eb720dd1992c2cc9abf1dd4b39c5a66",
       "bytes": 169
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/V.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/V.bcmap",
       "gitBlob": "fdec9906621904180f42bd5c91f377397fd6cf95",
       "bytes": 166
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/cmaps/WP-Symbol.bcmap",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/cmaps/WP-Symbol.bcmap",
       "gitBlob": "46729bbf30f3b2f176492d907fb8ca3f6a1e3026",
       "bytes": 179
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/iccs/CGATS001Compat-v2-micro.icc",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/iccs/CGATS001Compat-v2-micro.icc",
       "gitBlob": "b5a73495bfc7509837b300800d8197d94e83fab7",
       "bytes": 8464
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/iccs/LICENSE",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/iccs/LICENSE",
       "gitBlob": "4ee29e090cbd37377041c696bed983e66641d7cc",
       "bytes": 6553
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/image_decoders/pdf.image_decoders.min.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/image_decoders/pdf.image_decoders.min.mjs",
       "gitBlob": "d675a2a821a24f1f59397de855551b9704215a93",
       "bytes": 57893
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/image_decoders/pdf.image_decoders.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/image_decoders/pdf.image_decoders.mjs",
       "gitBlob": "98943ce1448535a8709e1b97683adac30388b491",
       "bytes": 158385
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/image_decoders/pdf.image_decoders.mjs.map",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/image_decoders/pdf.image_decoders.mjs.map",
       "gitBlob": "3725d020788d29ebe3608120a734987b5aff3fcd",
       "bytes": 404014
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/LICENSE",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/LICENSE",
       "gitBlob": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
       "bytes": 10174
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/pdf.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/pdf.mjs",
       "gitBlob": "58e7bd3b0cf792ac2c42a46ed4ee2a88076cddbf",
       "bytes": 537769
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/pdf.worker.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/pdf.worker.mjs",
       "gitBlob": "57c75fb49e9045a8313ecd782a8042e2bf903aca",
       "bytes": 1327591
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitDingbats.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitDingbats.pfb",
       "gitBlob": "30d52963e281dcd7e6dd70555340fc987d3568ef",
       "bytes": 29513
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitFixed.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitFixed.pfb",
       "gitBlob": "f12dcbce52babb40fb61765aa46ddf47e3846511",
       "bytes": 17597
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitFixedBold.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitFixedBold.pfb",
       "gitBlob": "cf8e24aee5962ebcf7e4d58d932cc3321f3cdd38",
       "bytes": 18055
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitFixedBoldItalic.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitFixedBoldItalic.pfb",
       "gitBlob": "d2880017c25716417f837a1c26044a0342fa3f9a",
       "bytes": 19151
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitFixedItalic.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitFixedItalic.pfb",
       "gitBlob": "d71697d4b638737a5545dd0cb28cba8f613e4eec",
       "bytes": 18746
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitSerif.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitSerif.pfb",
       "gitBlob": "3fa682efbb4b1d1941194a5dd8b78f39b33b72b0",
       "bytes": 19469
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitSerifBold.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitSerifBold.pfb",
       "gitBlob": "ff7c6ddecf6b689d93823c4c2a8c41e6e058de46",
       "bytes": 19395
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitSerifBoldItalic.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitSerifBoldItalic.pfb",
       "gitBlob": "460231fb88a0083e577ed534760307d7779fd82f",
       "bytes": 20733
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitSerifItalic.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitSerifItalic.pfb",
       "gitBlob": "d03a7c781e1a2b91481103dc3227a6bdca4a461c",
       "bytes": 21227
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/FoxitSymbol.pfb",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/FoxitSymbol.pfb",
       "gitBlob": "c8f9bca78c2f89ce40dff0afe6cdd7068061b3e6",
       "bytes": 16729
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/LiberationSans-Bold.ttf",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/LiberationSans-Bold.ttf",
       "gitBlob": "ee2371540417ffbc652745b059effa260430179f",
       "bytes": 137052
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf",
       "gitBlob": "42b5717ddb92dc6e85edc72fb5c3a798b380902e",
       "bytes": 135124
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/LiberationSans-Italic.ttf",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/LiberationSans-Italic.ttf",
       "gitBlob": "0cf61263494608cbf1fccecce606bc01a247d1e4",
       "bytes": 162036
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/LiberationSans-Regular.ttf",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/LiberationSans-Regular.ttf",
       "gitBlob": "366d1489cdde3523e488ed1ee85583618fb0c120",
       "bytes": 139512
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/LICENSE_FOXIT",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/LICENSE_FOXIT",
       "gitBlob": "8b4ed6dddf22b2fcc9f7f520cd23613b49307fa0",
       "bytes": 1553
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/standard_fonts/LICENSE_LIBERATION",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/standard_fonts/LICENSE_LIBERATION",
       "gitBlob": "213c182658826562cdcc02472a4e0869e225f64d",
       "bytes": 22154
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/jbig2_nowasm_fallback.js",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/jbig2_nowasm_fallback.js",
       "gitBlob": "6f11389f3da187cb65e13692d8fb661b6a912237",
       "bytes": 132439
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/jbig2.wasm",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/jbig2.wasm",
       "gitBlob": "0f600760ccaa6e7cfee1ce406807a8c6f7a22cb9",
       "bytes": 103671
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/LICENSE_JBIG2",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/LICENSE_JBIG2",
       "gitBlob": "37a329c636c65ab5fde4e471dc0bdf9b61d313cd",
       "bytes": 12862
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/LICENSE_OPENJPEG",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/LICENSE_OPENJPEG",
       "gitBlob": "e8fa41040dfbe8be524cac5b1bb19d60c6eb0320",
       "bytes": 2112
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/LICENSE_PDFJS_JBIG2",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/LICENSE_PDFJS_JBIG2",
       "gitBlob": "f1845baf6613d744626e975ec933de7cdde1f915",
       "bytes": 555
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/LICENSE_PDFJS_OPENJPEG",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/LICENSE_PDFJS_OPENJPEG",
       "gitBlob": "623929b849547b81e8d1f025f66ac0e347e27b88",
       "bytes": 1285
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/LICENSE_PDFJS_QCMS",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/LICENSE_PDFJS_QCMS",
       "gitBlob": "9cf106272ac3b56b0c4c80218e8fc10a664ca5f4",
       "bytes": 1036
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/LICENSE_PDFJS_QUICKJS",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/LICENSE_PDFJS_QUICKJS",
       "gitBlob": "0417c6e580cc14211fe01ca0f27eb1501e237358",
       "bytes": 1075
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/LICENSE_QCMS",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/LICENSE_QCMS",
       "gitBlob": "eec8246dfa81e83f19dae23f6c1fbf51720908c0",
       "bytes": 1121
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/LICENSE_QUICKJS",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/LICENSE_QUICKJS",
       "gitBlob": "2cf449dd3eea4291da7470bd322211b61981ccd8",
       "bytes": 1130
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/openjpeg_nowasm_fallback.js",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/openjpeg_nowasm_fallback.js",
       "gitBlob": "230e31d1af73a70ad5a6e97bbf6b1abcb7d6dbcb",
       "bytes": 338458
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/openjpeg.wasm",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/openjpeg.wasm",
       "gitBlob": "f88bf82205e826ee030fdb830bf7e05846ede5d2",
       "bytes": 220817
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/qcms_bg.wasm",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/qcms_bg.wasm",
       "gitBlob": "ea1d07bc4439d034d5a188bb78ef317c33f56787",
       "bytes": 96589
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/quickjs-eval.js",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/quickjs-eval.js",
       "gitBlob": "f087fb29602352e8be9a6e7f7d766ccdb0dda038",
       "bytes": 6232
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/pdfjs/wasm/quickjs-eval.wasm",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/pdfjs/wasm/quickjs-eval.wasm",
       "gitBlob": "42980e94aa4d7359e4113c968c67800b45462764",
       "bytes": 469105
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/reservation-flow.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/reservation-flow.mjs",
       "gitBlob": "042c862c7441ae95ac65dd1a969db4490908d02e",
       "bytes": 7127
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/reservation-post.mjs",
-      "gitBlob": "5ac38185e641f6dcccbc006db1b6b2c5013cca1f",
-      "bytes": 13376
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/reservation-post.mjs",
+      "gitBlob": "1f9bc694390b55116a25675f183536126166fef1",
+      "bytes": 13138
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/reservation-search.mjs",
-      "gitBlob": "30401dd24c867c16e239dd185f5388e523e17989",
-      "bytes": 25907
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/reservation-search.mjs",
+      "gitBlob": "f76c61eed52d3e92110cb7cbc1b0947ed6d979e6",
+      "bytes": 22859
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/rich.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/rich.mjs",
       "gitBlob": "ebbcf1d4ed691c61c0bde7c4fb57ffc6ea316b00",
       "bytes": 3312
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/app/zip.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/app/zip.mjs",
       "gitBlob": "023b136efecc93236e9fc43261665f89e2e0fe04",
       "bytes": 8915
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p03/domain-v012.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p03/domain-v012.mjs",
       "gitBlob": "3bda7f9a6f34d2fb5e99086d5000f38852fd57b9",
       "bytes": 17014
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p04/medical.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p04/medical.mjs",
       "gitBlob": "310a5ad4a05d0a0d492ed1553419d5ce7bfcc1df",
       "bytes": 27911
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p05/notes.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p05/notes.mjs",
       "gitBlob": "321a4a1adb51167b4266e0a94cc7633914348557",
       "bytes": 22931
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p06/editor.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p06/editor.mjs",
       "gitBlob": "5004d4869ad2168da2fd150ec1ea0f51e0e7e076",
       "bytes": 7620
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p07/retention.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p07/retention.mjs",
       "gitBlob": "08f516352ab26b5734ec547c957c4b9de4495a49",
       "bytes": 12737
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p08/notifications.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p08/notifications.mjs",
       "gitBlob": "9c2b48f5701146f07179066ff4670589cf98054f",
       "bytes": 8806
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p09/import-archive.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p09/import-archive.mjs",
       "gitBlob": "c5477173d2764a794d3a75f0c256f5c6ac0c7b8e",
       "bytes": 9181
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p09/import-model.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p09/import-model.mjs",
       "gitBlob": "77ecce421680b1f868147230b9729ba6251beb5b",
       "bytes": 6371
     },
     {
-      "path": "connected/live/releases/gcs-live-dbaf861ee8-79/p09/import.mjs",
+      "path": "connected/live/releases/gcs-live-d388365d8e-80/p09/import.mjs",
       "gitBlob": "86939c9487b7e2691c19a41f4a656d34a6acdad9",
       "bytes": 23415
     },
     {
       "path": "connected/live/start-v3.html",
-      "gitBlob": "04d7e104196363b5519c65d6c10b119cc6221b21",
+      "gitBlob": "adc2e9dbbe24be1600a7b31148ce191ec678c3b1",
       "bytes": 2775
     },
     {
       "path": "connected/live/start-v4.html",
-      "gitBlob": "04d7e104196363b5519c65d6c10b119cc6221b21",
+      "gitBlob": "adc2e9dbbe24be1600a7b31148ce191ec678c3b1",
       "bytes": 2775
     },
     {
       "path": "connected/live/start-v5.html",
-      "gitBlob": "04d7e104196363b5519c65d6c10b119cc6221b21",
+      "gitBlob": "adc2e9dbbe24be1600a7b31148ce191ec678c3b1",
       "bytes": 2775
     },
     {
       "path": "connected/live/start-v6.html",
-      "gitBlob": "04d7e104196363b5519c65d6c10b119cc6221b21",
+      "gitBlob": "adc2e9dbbe24be1600a7b31148ce191ec678c3b1",
       "bytes": 2775
     },
     {
@@ -1315,8 +1315,8 @@
       "bytes": 30240
     }
   ],
-  "note": "All booking post-actions optional; opt-in batch with resumable external handoffs.",
-  "uiVersion": "ver.79",
+  "note": "Restore independent optional post-booking actions; remove batch selection.",
+  "uiVersion": "ver.80",
   "updatedAt": "2026-12-30",
   "pdfEngine": {
     "name": "pdfjs-dist",
